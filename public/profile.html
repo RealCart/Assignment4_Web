@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile · Auth System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg"></div>
+
+    <main class="shell">
+      <section class="card">
+        <div class="brand">
+          <div class="logo">A</div>
+          <div>
+            <h1>Your profile</h1>
+            <p>Session-protected page.</p>
+          </div>
+        </div>
+
+        <div class="profileGrid">
+          <div class="pill">
+            <span class="k">Name</span>
+            <span class="v" id="p_name">—</span>
+          </div>
+          <div class="pill">
+            <span class="k">Email</span>
+            <span class="v" id="p_email">—</span>
+          </div>
+          <div class="pill">
+            <span class="k">User ID</span>
+            <span class="v mono" id="p_id">—</span>
+          </div>
+          <div class="pill">
+            <span class="k">Created</span>
+            <span class="v mono" id="p_created">—</span>
+          </div>
+        </div>
+
+        <div class="row" style="margin-top:14px;">
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <button class="btn ghost" id="btnRefresh" type="button">Refresh</button>
+            <button class="btn primary" id="btnLogout" type="button">Logout</button>
+          </div>
+        </div>
+
+        <div class="out">
+          <div class="outHead">
+            <span>Response</span>
+            <span id="statusDot" class="dot"></span>
+          </div>
+          <pre id="out">{}</pre>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
